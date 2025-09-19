@@ -52,5 +52,34 @@
         "x": 390,
         "y": 160,
         "wires": []
+    },
+    {
+        "id": "3aefa2093dbd4471",
+        "type": "inject",
+        "z": "d1851e53f80474a4",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "Hola Mundo",
+        "payloadType": "str",
+        "x": 190,
+        "y": 260,
+        "wires": [
+            [
+                "4393d0a47a543362"
+            ]
+        ]
     }
 ]
