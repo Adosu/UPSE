@@ -1,1 +1,56 @@
-[]
+[
+    {
+        "id": "d1851e53f80474a4",
+        "type": "tab",
+        "label": "Flujo 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "4dc8a88b62194bf3",
+        "type": "inject",
+        "z": "d1851e53f80474a4",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "Hola UPSE",
+        "payloadType": "str",
+        "x": 190,
+        "y": 160,
+        "wires": [
+            [
+                "4393d0a47a543362"
+            ]
+        ]
+    },
+    {
+        "id": "4393d0a47a543362",
+        "type": "debug",
+        "z": "d1851e53f80474a4",
+        "name": "Txt",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 390,
+        "y": 160,
+        "wires": []
+    }
+]
